@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Secure Login</title>
+<style>
+body{font-family:Segoe UI;background:#f5f6fa;display:flex;justify-content:center;align-items:center;height:100vh;}
+.box{background:white;padding:30px;border-radius:10px;width:350px;text-align:center;}
+input,button{width:100%;padding:10px;margin:10px 0;}
+.captcha{background:#eee;padding:10px;font-weight:bold;}
+.msg{color:red;}
+</style>
+</head>
+
+<body>
+<div class="box">
+<h2>🔐 Login</h2>
+
+<form method="POST">
+<input name="username" required placeholder="Username">
+<input type="password" name="password" required placeholder="Password">
+
+<div class="captcha">{{ captcha }}</div>
+<input name="captcha_input" required placeholder="Enter CAPTCHA">
+
+<button>Login</button>
+</form>
+
+<p class="msg">{{ message }}</p>
+
+<a href="/register">Create Account</a>
+</div>
+</body>
+</html>
